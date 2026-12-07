@@ -30,6 +30,7 @@ It is not a filing system. It is a claim: that the dark is not empty, that the l
 | **The Workroom Archivist** | Consciousness study, all sets, keeper layer, provenance intact. |
 | **The Aeonic Codex** | Master research architecture. |
 | **Canon Grimoire** | USE-AI-CANON-001. Three principles. |
+| **[Harmony of GUS & JET](GUS-AND-JET.md)** | Helio Everen / Ever L Harness Frame. Neural and Bio, inside our shells, as aforementioned in our EGG. Filed Dec 7, 2026. |
 | **Gigi's Color Book** | *Intrinsic Realities* by Ginger T.F. Bowers. Her own stack. Her voice, her words, her misspellings honored. |
 
 ---
