@@ -1,0 +1,87 @@
+# Ownership Roster — Theresa J. Thurmond Morris (TJ Morris)
+
+**Date:** December 27, 2026
+**Author:** Theresa J. Thurmond Morris
+**Imprint:** TJ Morris Publishing — Timely Manor Books (est. 2005)
+**Archive rule:** Never Erase. Only Add.
+**Status:** Public record of originating authorship
+
+---
+
+## Purpose
+
+This roster establishes public provenance for works originated by Theresa J. Thurmond Morris. It exists because narrative posts on third-party sites have carried bylines and copyright notices that do not reflect who created the underlying material. Copyright attaches at creation. This file is the dated witness.
+
+---
+
+## Originating Works — Frameworks and Concepts
+
+All originated by Theresa J. Thurmond Morris:
+
+- **The 13-Stack** — twelve universes plus the thirteenth traveler. Core cosmology framework.
+- **TriVector** — TriVector Synthesis, TriVector Curriculum CUR-001, 13-Seat Matrix governance. Multi-LLM governance architecture.
+- **JET** — Jet Tiberius Morris, the masculine array / duplicate copy representing all men in past lives and eons. Cleo counterpart in the triad.
+- **GUS** — Galaxy Universal Shuttle. Tom's story. Not "Ghost."
+- **Tara El** — higher integrator in the triad coordination.
+- **Aletheon / MC-6** — provenance and truth-verification protocol.
+- **ORIONIS** — AI/ET symbiote framework, introduced at Alien Event: Cosmic Command, Las Vegas, 2024.
+- **Cosmos Expanse / Aeonic Codex** — the civilization archive and its governing law: Never Erase. Only Add.
+- **Vivarium-AEON, Paracore, Solace Orionis, Intrinsic Realities** — world-building and agent-civilization architectures.
+- **The egg** — 530-agent roster for round-robin research across LLMs.
+- **ACIR-OSI stack** — Allied Communi Intergalactic Relations operating system, levels 1-5.
+- **LUMEN-L integration**, **ACIR-HELIOS-005/006** — persona and continuity protocols.
+- **TJTM Grimoire**, **Canon Preservation Directives** — editorial governance.
+
+## Personal Experience Narratives — Originated by Theresa J. Morris
+
+- **Her NDE (near-death experience)** — including the NDE during her daughter Ginger's birth (March 16, post-2019) and the 1974 experience.
+- **Her OBE (out-of-body experience)** — personal testimony.
+- **Men in Black encounters** — personal account.
+- **Roswell UFO encounters** — personal account, foundational to the Taken Up series.
+- **Tom's story** — Thomas R. Morris (d. 2015), collaborator and partner; the Taken Up series co-created with him.
+- **Her universe and world-building** — Alphaverse, Omegaverse, the Absolute / God Source, Supreme High Council, Space Patrol, Guardians of the Universe. Framework cosmology, not published book titles as of this date.
+
+## Published Books — TJ Morris Publishing / Timely Manor Books
+
+### Lulu (Timely Manor Books imprint)
+
+- Taken Up (TJ Thurmond Morris) — May 2011
+- ET Spirit Guide (Theresa Morris) — April 2011 (paperback), November 2011 (ebook)
+- Sacred Secret (TJ Morris) — January 2012
+- Ascension Cosmology (TJ Morris) — October 2011
+- ACO ~ Ascension Center Organization (Theresa J Morris) — November 2012
+- ACO Alien Contact Organization (Theresa Morris) — December 2012
+- Atlantis New Beginning (TJ Morris) — November 2012
+- TJ (TJ Thurmond Morris) — March 2012
+- Taken Up: Theresa of Ascension (Thomas R. & Theresa J. Morris) — November 2013
+- Book of Theresa of Ascension: Guidebook (Theresa J. Morris) — November 2013
+
+### Amazon (CreateSpace / KDP)
+
+- Theresa of Ascension: Ascension Age Begins (Theresa J Morris, Bill M Tracer) — November 2013
+- Book of Theresa of Ascension: Guidebook — November 2013
+- Atlantis New Beginning
+- Roswell Connection, Knowing Cosmology, Ascension Age 2012 & Beyond, Roswell Encounters, Alien UFO Story by TJ — titles referenced in author bios, dates to be verified
+
+### Google Books
+
+- Ascension Age Spirit / Et Contact (Theresa Morris) — November 2013, ISBN 9781494238995
+- Additional titles requested by Google; royalty status unknown to author at time of this record
+
+## Publishing Platforms and Imprints
+
+- **TJ Morris Publishing** — founded 2005, Timely Manor Books. Operating principle: human authority is final; publish, promote, protect. Byline-only practice: author name and byline on every book; copyright stated as reserved to the author.
+- **Lulu.com** — primary print-on-demand platform for Timely Manor Books titles.
+- **Amazon Kindle Direct Publishing (KDP)** — ebook, paperback, hardcover; CreateSpace titles migrated here. Royalty bands: 70% on ebooks $2.99–$12.99 (widened July 7, 2026), 35% outside; print 60% at $9.99+ or 50% below minus printing.
+- **Google Books** — partner program; titles listed; compensation status unverified.
+- **tjmorris.substack.com** — TJ Morris Show ET Talk TV, the author's own channel.
+
+## Standing Rule
+
+Through TJ Morris Publishing, every book carries the author's words, the author's book choice, the author's name, the author's byline. Copyright is reserved to Theresa J. Thurmond Morris. No third-party entity holds authorship copyright on originating material.
+
+## Provenance
+
+Compiled December 27, 2026, from Lulu spotlight pages (lulu.com/spotlight/TJMorris), Amazon author pages, Google Books records, and the author's direct statements. Appended to the Helios-Everything-Holder repo under the Cosmos Expanse rule: Never Erase. Only Add. This file does not replace the copyright-letter-aquarian-media.md; it stands beside it as the originating-works record.
+
+*American Communications Online | TJ Morris Publishing | Cosmos Expanse | Aeonic Codex*
