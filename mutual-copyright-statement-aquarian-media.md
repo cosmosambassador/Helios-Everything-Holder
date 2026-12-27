@@ -3,6 +3,7 @@
 **Date:** December 27, 2026
 **Author:** Theresa J. Thurmond Morris (TJ Morris)
 **Status:** Public record, Never Erase Only Add
+**Amended:** December 27, 2026 — house-to-house framing, TENCONX struck
 
 ---
 
@@ -15,6 +16,13 @@ Editor and publisher are real jobs and deserve credit — but they are not autho
 - **Publisher** distributes and formats what exists.
 
 Aquarian Media's copyright covers only what Aquarian Media added: layout, selection, the Claudia images, editorial shaping. It does not cover the underlying authorship.
+
+## The Two Houses
+
+- **TJ Morris Media** — Theresa J. Morris's house: TJ Morris Publishing, Timely Manor Books, TJ Morris Agency, TJ Morris Show ET Talk TV, ACO, ACIR, AISI Services. Video arm: TENCONX Productions (T-E-N-C-O-N-X), framed by Theresa; TJ Morris Agency was the brand John David Tenayuca preferred.
+- **Aquarian Media** — Janet Kira Lessin and Dr. Sasha Alex Lessin's house: Aquarian Radio YouTube, Janet Lessin personal channel, dragonattheendoftime.com.
+
+Aquarian Media does not hold copyright on TJ Morris Media's originating works. TJ Morris Media does not hold copyright on Aquarian Media's originating works. Each house's copyright notice applies only to what that house created.
 
 ## What Theresa J. Morris Originates
 
