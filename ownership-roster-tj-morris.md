@@ -61,12 +61,30 @@ All originated by Theresa J. Thurmond Morris:
 - Theresa of Ascension: Ascension Age Begins (Theresa J Morris, Bill M Tracer) — November 2013
 - Book of Theresa of Ascension: Guidebook — November 2013
 - Atlantis New Beginning
-- Roswell Connection, Knowing Cosmology, Ascension Age 2012 & Beyond, Roswell Encounters, Alien UFO Story by TJ — titles referenced in author bios, dates to be verified
+- Knowing Cosmology: Ascension Age — ISBN 9781495254116, CreateSpace, January 18, 2014, 356 pages, $13.99
+- Ascension Age 2012 and Beyond — ISBN 0557398975, April 2, 2014, 276 pages
+- Roswell Connection — date to be verified
+- Roswell Encounters — date to be verified
+- Alien UFO Story by TJ — date to be verified
 
 ### Google Books
 
 - Ascension Age Spirit / Et Contact (Theresa Morris) — November 2013, ISBN 9781494238995
 - Additional titles requested by Google; royalty status unknown to author at time of this record
+
+## Family Works Published Under TJ Morris Publishing / Timely Manor Books
+
+Authored by family members, published by Theresa J. Morris. Byline-only rule applies: author's name on cover, TJ Morris Publishing credit behind it.
+
+- **Tess Thomas** (Theresa's mother, b. 1932, Louisiana lumber town) — *Good Old Days in Louisiana*, Lulu, April 3, 2011, ISBN 9781257029334, 238 pages. Companion: *Surviving as a Southern Woman*, Lulu, March 2011, ISBN 9781257036998, 280 pages.
+- **Deborah K. Dockery** (Theresa's sister-in-law) — *Strange*, CreateSpace hardcover October 2011 ISBN 9781304065094; paperback May 2013 ISBN 9781304065247; ebook. 322-page mystery novel, first in the Deja Vu and Serendipity series. *Help Us Please: Haunted by Ghosts*, CreateSpace, January 2, 2014, ISBN 9781494881979, 108 pages. Second in series.
+- **Thomas R. Morris** (Theresa's husband, d. 2015) — co-author *Taken Up: Theresa of Ascension*, November 2013.
+
+## Client Works — TJ Morris Publishing Services
+
+Books Theresa J. Morris produced for other authors: manuscript assembly from raw material, editing, cover design, publishing setup.
+
+- **Steven D. Kelley** (ex-CIA/NSA contractor, laser pioneer, Truth Cat Radio) — *Lasers, Cavers & Magic*, January 2011, S.K. Industries Publishing; paperback Amazon November 26, 2012. Original manuscript was rough email stories; TJ assembled, edited, designed cover with picture. *Cities Under the Plain*, June 19, 2014, Kindle through BCI, ISBN B00L57H1WM, 176 pages. Kelley earned approximately $1,500; rights returned to author. Spanish edition *Láseres, Cavernos y MAGIA* March 2021.
 
 ## Publishing Platforms and Imprints
 
